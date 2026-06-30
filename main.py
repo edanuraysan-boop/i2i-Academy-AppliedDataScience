@@ -6,7 +6,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, confusion_matrix
 from sklearn.ensemble import RandomForestClassifier
 
-# 2. Veri Setini Yükleme
+# Veri Setini Yükleme
 
 data = load_breast_cancer()
 
